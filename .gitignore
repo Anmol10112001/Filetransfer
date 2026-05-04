@@ -73,3 +73,10 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Custom ignores
+*.zip
+.agents/
+.npm-cache/
+delete-test.txt
+rename-src.txt
